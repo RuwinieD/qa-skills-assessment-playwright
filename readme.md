@@ -29,11 +29,6 @@ This project contains Playwright automation scripts for testing the related best
 4. Install Playwright browsers
 
 ## Run Tests
-
-Run all tests:
-npx playwright test
-
-## Run Tests
 ```bash
 npx playwright test
 npx playwright test --headed
@@ -50,3 +45,4 @@ Since the automation runs against the **live eBay website**, the DOM structure o
 ## Author
 
 Ruwinie Dissanayake
+
